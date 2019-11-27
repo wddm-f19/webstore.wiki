@@ -5,6 +5,7 @@ Develop a functional single-page e-commerce application interface.
 
 You may use the provided `index.html` as an example file, or a starting template only. It is expected that your page will deviate significantly from the sample to create a unique application interface.
 
+---
 
 ## Minimum deliverable
 
@@ -30,6 +31,8 @@ Minimum functionality should include:
 - Sort by at least two metrics, each in both directions (ascending and descending)
 - Search by name (partial match, non case sensitive)
 - Filter by at least two other metrics using: `radio`, `checkbox`, or `select`
+- Product's should display at least one option as form components dynamically
+  - _For example_: A product comes in 3 colours, which is stored as an Array inside of the product. Each colour option is represented in the UI as a radio button, created dynamically
 
 ### Interface
 
@@ -44,7 +47,6 @@ All code, images or other materials references in any part from a source outside
 Code should be sufficiently commented so that all logic and functionality is clear at a glance.
 
 Projects with un-cited code will be penalized and may possibly lead to further action if deemed to be plagiarism. Code examples found online can be referenced, or may be used in small parts, but should never be directly copied/used in blocks.
-
 
 ## Additional deliverable ideas
 
@@ -62,6 +64,7 @@ Some ideas for additional functionality that you may consider:
 
 You may discuss other possibilities with the course instructor if you are unsure about the scope and/or requirements for implementation of a feature.
 
+---
 
 ## Course breakdown 
 
@@ -79,6 +82,8 @@ The above _may_ include:
   - Including efficiency of conditions, loops, etc.
 - Functional structure and data integrity (immutability)
 - Data: storing, retrieving, parsing, formatting, display
+- Holding user state data and updating the UI on change of data
+
 
 ### WDDM 114: Applied Web Design
 
@@ -86,7 +91,7 @@ Topics/categories assessed for this course:
 1. Content and content structure
 2. Responsive styling
 3. Product template and state management
-4. Events and management form components (UI/UX)
+4. Events and management of form components (UI/UX)
   
 The above _may_ include:
 - Form components are styled and usable
@@ -95,6 +100,7 @@ The above _may_ include:
 - Output of dynamic content to the document
 - Dynamic interface, usability, and interactions
 
+---
 
 ## Submission
 
@@ -109,6 +115,7 @@ Before submitting, use the following tools to ensure your site passes the minimu
   - Chrome Developer Tools > "Audit" Tab > Device: "Mobile" > "Run audits"
 - (Suggested, not required) Assess live site with Wave: https://wave.webaim.org/
 
+---
 
 ## Grading
 
