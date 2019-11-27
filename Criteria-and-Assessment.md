@@ -5,7 +5,6 @@ Develop a functional single-page e-commerce application interface.
 
 You may use the provided `index.html` as an example file, or a starting template only. It is expected that your page will deviate significantly from the sample to create a unique application interface.
 
----
 
 ## Minimum deliverable
 
@@ -64,7 +63,6 @@ Some ideas for additional functionality that you may consider:
 
 You may discuss other possibilities with the course instructor if you are unsure about the scope and/or requirements for implementation of a feature.
 
----
 
 ## Course breakdown 
 
@@ -100,7 +98,6 @@ The above _may_ include:
 - Output of dynamic content to the document
 - Dynamic interface, usability, and interactions
 
----
 
 ## Submission
 
@@ -115,7 +112,6 @@ Before submitting, use the following tools to ensure your site passes the minimu
   - Chrome Developer Tools > "Audit" Tab > Device: "Mobile" > "Run audits"
 - (Suggested, not required) Assess live site with Wave: https://wave.webaim.org/
 
----
 
 ## Grading
 
