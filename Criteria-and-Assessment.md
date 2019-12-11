@@ -26,7 +26,7 @@ At minimum, each product (Object) should include:
 
 Minimum functionality should include:
 
-- Products are split into pages if they exceed a specified amount (may be variable)
+- Products are split into pages if they exceed a specified number of items per page (may be variable)
 - Sort by at least two metrics, each in both directions (ascending and descending)
 - Search by name (partial match, non case sensitive)
 - Filter by at least two other metrics using: `radio`, `checkbox`, or `select`
